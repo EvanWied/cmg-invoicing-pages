@@ -18,8 +18,9 @@ Effective December 12, 2026.
 - **Who:** Confluence Medical Group PLLC runs this tool for its own use only.
 - **What it reads:** CMG's own QuickBooks Online data, only what's needed to prepare CMG's draft
   invoices and bills (customer, vendor, item and invoice details).
-- **Where that data goes:** QuickBooks, and CMG's own email, OneDrive and files on one CMG
-  computer (a weekly summary, a tracking sheet and run logs). Nothing leaves CMG.
+- **Where that data goes:** QuickBooks, and CMG's own email, OneDrive and a tracking sheet on one
+  CMG computer. Run logs on that computer record what the tool did, not QuickBooks data. Nothing
+  leaves CMG.
 - **Not shared:** with no third parties and no other QuickBooks companies. No cookies, no
   tracking, no advertising.
 - **Kept:** in QuickBooks under CMG's own records policy. Local logs stay on that one CMG
