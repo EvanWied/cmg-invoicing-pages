@@ -1,8 +1,9 @@
 
 # CMG Invoicing Automation
 
-An internal tool used only by CMG to prepare its own QuickBooks Online records. It isn't offered,
-sold or licensed to anyone else, and there is nothing to sign up for or sign in to here.
+An internal tool used only by Confluence Medical Group PLLC ("CMG") to prepare its own QuickBooks
+Online records. It isn't offered, sold or licensed to anyone else, and there is nothing to sign up
+for or sign in to here.
 
 ## Terms of use
 
@@ -12,14 +13,22 @@ send invoices or make payments.
 
 ## Privacy
 
-- The tool reads and writes CMG's own QuickBooks Online data, and only to prepare CMG's draft
-  invoices and bills. That data stays in QuickBooks.
-- The tool collects no data from anyone outside CMG, uses no cookies or tracking, and shares
-  nothing with third parties.
-- Its QuickBooks connection key is kept in the operating system's credential store on a single
-  CMG computer, never in a file or on a server.
+Effective December 12, 2026.
+
+- **Who:** Confluence Medical Group PLLC runs this tool for its own use only.
+- **What it reads:** CMG's own QuickBooks Online data, only what's needed to prepare CMG's draft
+  invoices and bills (customer, vendor, item and invoice details).
+- **Where that data goes:** QuickBooks, and CMG's own email, OneDrive and files on one CMG
+  computer (a weekly summary, a tracking sheet and run logs). Nothing leaves CMG.
+- **Not shared:** with no third parties and no other QuickBooks companies. No cookies, no
+  tracking, no advertising.
+- **Kept:** in QuickBooks under CMG's own records policy. Local logs stay on that one CMG
+  computer. Disconnecting the app stops all access.
+- **Security:** the connection key is stored in the operating system's credential store on one
+  computer, never in a file or on a server.
+- **Contact:** evan.wiedenhoefer@confluence-medical.com
 
 ## Disconnected
 
 If you've disconnected this app from QuickBooks, it can no longer read or write CMG's QuickBooks
-data. To connect again, contact the person at CMG who looks after the tool.
+data. To connect again, contact evan.wiedenhoefer@confluence-medical.com.
